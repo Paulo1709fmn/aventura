@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Badminton: O Torneio dos Mestres</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main>
+
+        <!-- PASSO 0 -->
+        <div class="passo ativo" id="passo-0">
+
+            <img 
+                src="https://i.pinimg.com/1200x/2e/31/b8/2e31b882750c46c812757d0e522d5455.jpg"
+                alt="Quadra de Badminton"
+            >
+
+            <p>
+                Você está na final do Grande Torneio Aberto de Badminton.
+                O placar está empatado no último set.
+                Como você pretende começar o seu serviço?
+            </p>
+
+            <button class="btn-proximo" data-proximo="1">
+                Saque Curto (Frente da rede)
+            </button>
+
+            <button class="btn-proximo" data-proximo="2">
+                Saque Longo (Fundo de quadra)
+            </button>
+        </div>
+
+        <!-- PASSO 1 -->
+        <div class="passo" id="passo-1">
+
+            <img 
+                src="https://i.pinimg.com/1200x/d0/80/d8/d080d86034f8f1753d1ee657ec0c2d0a.jpg"
+                alt="Jogador concentrado"
+            >
+
+            <p>
+                Seu oponente é pego de surpresa pelo saque curto
+                e devolve uma peteca alta no meio da quadra.
+                É a sua chance de atacar!
+            </p>
+
+            <button class="btn-proximo" data-proximo="3">
+                Dar um Smash (Cortada forte)
+            </button>
+
+            <button class="btn-proximo" data-proximo="4">
+                Tentar uma Deixadinha (Drop shot)
+            </button>
+        </div>
+
+        <!-- PASSO 2 -->
+        <div class="passo" id="passo-2">
+
+            <img 
+                src="https://i.pinimg.com/736x/0e/8b/1d/0e8b1df6f7ff5cdb5d3130269596bfb0.jpg"
+                alt="Defesa no badminton"
+            >
+
+            <p>
+                Seu oponente estava esperando o saque longo
+                e rebate com um Clear potente para o fundo da quadra.
+                Você corre desesperadamente para trás!
+            </p>
+
+            <button class="btn-proximo" data-proximo="5">
+                Rebater de costas (Lob defensivo)
+            </button>
+
+            <button class="btn-proximo" data-proximo="6">
+                Tentar um salto para interceptar
+            </button>
+        </div>
+
+        <!-- PASSO 3 -->
+        <div class="passo" id="passo-3">
+
+            <img 
+                src="https://i.pinimg.com/1200x/13/8c/f5/138cf5bb5e1138a006088684c1e45ab2.jpg"
+                alt="Smash no badminton"
+            >
+
+            <p>
+                O Smash foi perfeito!
+                A peteca atingiu velocidade absurda
+                e o adversário mal conseguiu reagir.
+                Você ganha o ponto e conquista o Match Point!
+            </p>
+
+            <button class="btn-proximo" data-proximo="7">
+                Ir para o ponto decisivo
+            </button>
+        </div>
+
+        <!-- PASSO 4 -->
+        <div class="passo" id="passo-4">
+
+            <img 
+                src="https://i.pinimg.com/1200x/cb/cc/62/cbcc6245599b846bbed34756e141297a.jpg"
+                alt="Erro no badminton"
+            >
+
+            <p>
+                A deixadinha ficou alta demais na rede.
+                O adversário correu e finalizou o ponto.
+                Você perdeu o momento da partida.
+            </p>
+
+            <button class="btn-proximo" data-proximo="0">
+                Recuperar o foco
+            </button>
+        </div>
+
+        <!-- PASSO 5 -->
+        <div class="passo" id="passo-5">
+
+            <img 
+                src="https://i.pinimg.com/1200x/2e/31/b8/2e31b882750c46c812757d0e522d5455.jpg"
+                alt="Jogada defensiva"
+            >
+
+            <p>
+                Incrível!
+                Seu Lob defensivo caiu exatamente na linha.
+                O adversário pede revisão do lance.
+            </p>
+
+            <button class="btn-proximo" data-proximo="7">
+                Aguardar decisão do juiz
+            </button>
+        </div>
+
+        <!-- PASSO 6 -->
+        <div class="passo" id="passo-6">
+
+            <img 
+                src="https://i.pinimg.com/736x/cb/d0/f0/cbd0f0ebfa99dc96e2c03b0f672b7b48.jpg"
+                alt="Lesão esportiva"
+            >
+
+            <p>
+                Você saltou, mas torceu o pé na aterrissagem.
+                Sem equilíbrio, não conseguiu devolver a peteca.
+                Fim de jogo.
+            </p>
+
+            <button class="btn-proximo" data-proximo="0">
+                Fazer fisioterapia e tentar novamente
+            </button>
+        </div>
+
+        <!-- PASSO 7 -->
+        <div class="passo" id="passo-7">
+
+            <img 
+                src="https://i.pinimg.com/1200x/d0/80/d8/d080d86034f8f1753d1ee657ec0c2d0a.jpg"
+                alt="Final de campeonato"
+            >
+
+            <p>
+                É o Match Point.
+                O rali já dura mais de 40 trocas.
+                Suas pernas estão pesadas.
+                O que define sua vitória agora?
+            </p>
+
+            <button class="btn-proximo" data-proximo="9">
+                Ataque total
+            </button>
+
+            <button class="btn-proximo" data-proximo="10">
+                Jogar com paciência
+            </button>
+        </div>
+
+        <!-- PASSO 9 -->
+        <div class="passo" id="passo-9">
+
+            <img 
+                src="https://i.pinimg.com/1200x/d0/80/d8/d080d86034f8f1753d1ee657ec0c2d0a.jpg"
+                alt="Vitória no badminton"
+            >
+
+            <p>
+                Você acerta o smash mais poderoso da sua vida.
+                A peteca explode no canto da quadra.
+                O ginásio inteiro enlouquece!
+            </p>
+
+            <button class="btn-proximo" data-proximo="11">
+                Levantar o troféu
+            </button>
+        </div>
+
+        <!-- PASSO 10 -->
+        <div class="passo" id="passo-10">
+
+            <img 
+                src="https://i.pinimg.com/1200x/13/8c/f5/138cf5bb5e1138a006088684c1e45ab2.jpg"
+                alt="Campeão"
+            >
+
+            <p>
+                Sua paciência funcionou.
+                O adversário erra a última jogada.
+                Você é o novo campeão do torneio!
+            </p>
+
+            <button class="btn-proximo" data-proximo="11">
+                Comemorar com a equipe
+            </button>
+        </div>
+
+        <!-- PASSO 11 -->
+        <div class="passo" id="passo-11">
+
+            <img 
+                src="https://i.pinimg.com/1200x/cb/cc/62/cbcc6245599b846bbed34756e141297a.jpg"
+                alt="Troféu de campeão"
+            >
+
+            <p>
+                Parabéns!
+                Você dominou a quadra,
+                venceu a pressão
+                e agora é o número 1 do ranking mundial de badminton!
+            </p>
+
+            <button class="btn-proximo" data-proximo="0">
+                Jogar novo torneio
+            </button>
+        </div>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+
+</body>
+</html>
